@@ -8,7 +8,7 @@ Stuck? Click Help and the A\* algorithm draws the way from where you stand.**
 [![C++](https://img.shields.io/badge/C%2B%2B-EasyX-00599C?logo=cplusplus&logoColor=white)](https://easyx.cn/)
 [![Visual Studio](https://img.shields.io/badge/Visual%20Studio-2022-5C2D91)](#build-from-source)
 [![Platform](https://img.shields.io/badge/platform-Windows-0078D6)](#build-from-source)
-[![License](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
+[![License](https://img.shields.io/badge/code-AGPL--3.0-blue)](LICENSE)
 
 **English** · [简体中文](README.zh-CN.md)
 
@@ -75,6 +75,8 @@ MazeSolver-Astar/
 
 ## License
 
-The **source code** is released under the [MIT License](LICENSE).
+The **source code** is released under the [AGPL-3.0 License](LICENSE).
 
-The **images and music** in `test/` come from third parties and are **not** covered by the MIT License. See [NOTICE.md](NOTICE.md). If you redistribute the game, replace them with assets you have the rights to.
+The **images and music** in `test/` come from third parties and are **not** covered by the AGPL-3.0 License. See [NOTICE.md](NOTICE.md). If you redistribute the game, replace them with assets you have the rights to.
+
+Copyright (c) 2024 chchaoo

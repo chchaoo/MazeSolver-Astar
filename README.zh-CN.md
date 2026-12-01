@@ -8,7 +8,7 @@
 [![C++](https://img.shields.io/badge/C%2B%2B-EasyX-00599C?logo=cplusplus&logoColor=white)](https://easyx.cn/)
 [![Visual Studio](https://img.shields.io/badge/Visual%20Studio-2022-5C2D91)](#从源码编译)
 [![平台](https://img.shields.io/badge/platform-Windows-0078D6)](#从源码编译)
-[![许可证](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
+[![许可证](https://img.shields.io/badge/code-AGPL--3.0-blue)](LICENSE)
 
 [English](README.md) · **简体中文**
 
@@ -75,6 +75,6 @@ MazeSolver-Astar/
 
 ## 许可证
 
-**源代码**采用 [MIT 许可证](LICENSE)。
+**源代码**采用 [AGPL-3.0 许可证](LICENSE)。
 
-`test/` 里的**图片和音乐**来自第三方，**不在** MIT 许可证的授权范围内，详见 [NOTICE.md](NOTICE.md)。如果要再分发这个游戏，请换成你有权使用的素材。
+`test/` 里的**图片和音乐**来自第三方，**不在** AGPL-3.0 许可证的授权范围内，详见 [NOTICE.md](NOTICE.md)。如果要再分发这个游戏，请换成你有权使用的素材。
